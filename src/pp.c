@@ -1404,7 +1404,7 @@ static struct val invoke(struct ppvar *v, struct val *args, int nargs)
         while (i < np && strcmp(pn[i], kn[k]) != 0)
             i++;
         if (i == np)
-            pp_error("%s is not a parameter of the procedure", kn[k]);
+            pp_error("%.31s is not a parameter of the procedure", kn[k]);
         if (i >= 16)
             pp_error("%s", "too many arguments");
         for (; nargs <= i; nargs++)
